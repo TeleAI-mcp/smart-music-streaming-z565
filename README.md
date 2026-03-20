@@ -1,2 +1,3 @@
-# smart-music-streaming-z565
-A music streaming service for modern development workflows
+# Smart Music Streaming Z565
+
+A music streaming service for modern development workflows.
